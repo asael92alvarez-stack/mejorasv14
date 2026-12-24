@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "ORINOCO Accesorios POS",
+  "short_name": "Orinoco POS",
+  "description": "Gestión, punto de venta, créditos, inventario y auditoría física para Orinoco Accesorios.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FFFBFD",
+  "theme_color": "#D9388C",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "ORINOCO Accesorios POS",
+  "description": "Sistema unificado de gestión, punto de venta, créditos, inventario, auditoría física y sincronización multi-dispositivo para Orinoco Accesorios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
