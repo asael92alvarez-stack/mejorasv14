@@ -3,7 +3,8 @@
 
 @theme {
   --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-editorial: "Playfair Display", Georgia, Cambria, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
 
   --color-orinoco: var(--orinoco-primary);
@@ -23,34 +24,34 @@
   color-scheme: light;
   --orinoco-primary: #d9388c;
   --orinoco-primary-hover: #be2b78;
-  --orinoco-soft: #fdf2f8;
-  --orinoco-line: #ece2e8;
-  --orinoco-canvas: #f6f2f5;
+  --orinoco-soft: #fdebf4;
+  --orinoco-line: #efdce7;
+  --orinoco-canvas: #fbf5f8;
   --orinoco-surface: #ffffff;
-  --orinoco-surface-muted: #f2ecf0;
-  --orinoco-ink: #18131a;
-  --orinoco-ink-secondary: #5a4e5c;
-  --orinoco-ink-muted: #827585;
-  --orinoco-shadow: 0 2px 10px -2px rgba(24, 19, 26, 0.04), 0 1px 2px rgba(24, 19, 26, 0.03);
-  --orinoco-hatch: rgba(24, 19, 26, 0.08);
-  --orinoco-hatch-base: #efe9ed;
+  --orinoco-surface-muted: #f6ebf1;
+  --orinoco-ink: #1e141c;
+  --orinoco-ink-secondary: #5e4b5b;
+  --orinoco-ink-muted: #8a7286;
+  --orinoco-shadow: 0 4px 16px -4px rgba(217, 56, 140, 0.08), 0 1px 3px rgba(30, 20, 28, 0.04);
+  --orinoco-hatch: rgba(217, 56, 140, 0.09);
+  --orinoco-hatch-base: #f4e7ee;
 }
 
 .dark {
   color-scheme: dark;
-  --orinoco-primary: #e44797;
-  --orinoco-primary-hover: #f05ca7;
-  --orinoco-soft: rgba(228, 71, 151, 0.14);
-  --orinoco-line: #2d2533;
-  --orinoco-canvas: #0e0b11;
-  --orinoco-surface: #17131c;
-  --orinoco-surface-muted: #221c29;
-  --orinoco-ink: #f7f3f8;
-  --orinoco-ink-secondary: #c4b8c8;
-  --orinoco-ink-muted: #928497;
-  --orinoco-shadow: 0 4px 18px -4px rgba(0, 0, 0, 0.45);
-  --orinoco-hatch: rgba(255, 255, 255, 0.07);
-  --orinoco-hatch-base: #261f2d;
+  --orinoco-primary: #e84b9c;
+  --orinoco-primary-hover: #f264ae;
+  --orinoco-soft: rgba(232, 75, 156, 0.16);
+  --orinoco-line: #322436;
+  --orinoco-canvas: #0f0b12;
+  --orinoco-surface: #18131d;
+  --orinoco-surface-muted: #241b2b;
+  --orinoco-ink: #f9f3f8;
+  --orinoco-ink-secondary: #cab8c9;
+  --orinoco-ink-muted: #9b849a;
+  --orinoco-shadow: 0 6px 22px -6px rgba(0, 0, 0, 0.52);
+  --orinoco-hatch: rgba(255, 255, 255, 0.08);
+  --orinoco-hatch-base: #2a2031;
 }
 
 @layer base {
@@ -65,9 +66,19 @@
     margin: 0;
     min-height: 100vh;
     background-color: var(--orinoco-canvas);
+    background-image:
+      radial-gradient(ellipse 65% 42% at 10% 0%, rgba(244, 114, 182, 0.11), transparent 65%),
+      radial-gradient(ellipse 55% 40% at 92% 6%, rgba(250, 204, 21, 0.08), transparent 60%);
+    background-attachment: fixed;
     color: var(--orinoco-ink);
     overflow-x: hidden;
     transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .dark body {
+    background-image:
+      radial-gradient(ellipse 65% 42% at 12% 0%, rgba(232, 75, 156, 0.12), transparent 65%),
+      radial-gradient(ellipse 50% 35% at 92% 8%, rgba(250, 204, 21, 0.04), transparent 60%);
   }
 
   h1,
@@ -86,6 +97,22 @@
   }
 }
 
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+.orinoco-active-pill {
+  background: linear-gradient(135deg, #f059a6 0%, #d9388c 65%, #c22878 100%);
+  color: #ffffff;
+  box-shadow: 0 6px 16px -4px rgba(217, 56, 140, 0.44);
+}
+
+.dark .orinoco-active-pill {
+  background: linear-gradient(135deg, #f060ab 0%, #dc3a8e 65%, #b82570 100%);
+  color: #ffffff;
+  box-shadow: 0 6px 18px -4px rgba(232, 75, 156, 0.42);
+}
+
 .bento-card {
   background-color: var(--orinoco-surface);
   border: 1px solid var(--orinoco-line);
@@ -94,7 +121,7 @@
 }
 
 .orinoco-hero-gradient {
-  background: linear-gradient(135deg, #ee58a6 0%, #d9388c 48%, #9e1f63 100%);
+  background: linear-gradient(135deg, #f261ab 0%, #d9388c 48%, #a61f68 100%);
   position: relative;
   overflow: hidden;
 }

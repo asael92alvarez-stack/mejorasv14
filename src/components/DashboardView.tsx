@@ -196,9 +196,9 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
       {/* Saludo principal estilo V14 */}
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 pt-1">
         <div>
-          <h1 className="text-[28px] sm:text-[34px] font-bold tracking-tight text-ink leading-[1.12]">
+          <h1 className="font-editorial text-[30px] sm:text-[38px] font-semibold tracking-tight text-ink leading-[1.12]">
             {greeting},{' '}
-            <span className="text-ink-muted font-medium">{userName}</span>
+            <span className="italic font-medium text-orinoco">{userName}</span>
           </h1>
           <p className="text-sm text-ink-secondary mt-1.5">
             Así marcha tu tienda hoy · tasa activa Bs. {exchangeRate.toFixed(2)} / $

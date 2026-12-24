@@ -651,7 +651,7 @@ export const PosView: React.FC<PosViewProps> = ({
     <div className="space-y-4">
       <div className="flex items-center justify-between gap-3">
         <div>
-          <h2 className="text-2xl font-bold tracking-tight text-ink">Punto de venta</h2>
+          <h2 className="font-editorial text-[26px] sm:text-3xl font-semibold tracking-tight text-ink">Punto de venta</h2>
           <p className="text-sm text-ink-secondary mt-0.5">
             Toca una prenda para agregarla. Cobro convertido automáticamente a tasa Bs. {exchangeRate.toFixed(2)}.
           </p>

@@ -85,7 +85,7 @@ export const SecurityView: React.FC<SecurityViewProps> = ({
     <div className="space-y-6">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
-          <h2 className="text-2xl font-bold tracking-tight text-ink">Seguridad y bitácora</h2>
+          <h2 className="font-editorial text-[26px] sm:text-3xl font-semibold tracking-tight text-ink">Seguridad y bitácora</h2>
           <p className="text-sm text-ink-secondary mt-0.5">
             Operadores con PIN cifrado (SHA-256 con sal) y registro auditable de cada acción.
           </p>

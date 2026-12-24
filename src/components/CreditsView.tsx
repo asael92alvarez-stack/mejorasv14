@@ -145,7 +145,7 @@ export const CreditsView: React.FC<CreditsViewProps> = ({
     <div className="space-y-5 bento-enter">
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 pt-1">
         <div>
-          <h2 className="text-[26px] sm:text-3xl font-bold tracking-tight text-ink">
+          <h2 className="font-editorial text-[28px] sm:text-[34px] font-semibold tracking-tight text-ink">
             Créditos y cuotas
           </h2>
           <p className="text-sm text-ink-secondary mt-0.5">
@@ -277,10 +277,10 @@ export const CreditsView: React.FC<CreditsViewProps> = ({
               key={btn.id}
               type="button"
               onClick={() => onFilterChange(btn.id)}
-              className={`min-h-[36px] px-3.5 rounded-full text-xs font-semibold whitespace-nowrap shrink-0 transition-colors ${
+              className={`min-h-[36px] px-3.5 rounded-full text-xs font-semibold whitespace-nowrap shrink-0 transition-all ${
                 filter === btn.id
-                  ? 'bg-ink text-canvas shadow-xs'
-                  : 'text-ink-secondary hover:text-ink'
+                  ? 'orinoco-active-pill'
+                  : 'text-ink-secondary hover:text-orinoco'
               }`}
             >
               {btn.label}
@@ -497,8 +497,8 @@ export const CreditsView: React.FC<CreditsViewProps> = ({
                   <button
                     type="button"
                     onClick={() => handlePayCurrencyToggle('USD')}
-                    className={`px-3 py-1 text-xs font-semibold rounded-full ${
-                      payCurrency === 'USD' ? 'bg-ink text-canvas shadow-xs' : 'text-ink-secondary'
+                    className={`px-3 py-1 text-xs font-semibold rounded-full transition-all ${
+                      payCurrency === 'USD' ? 'orinoco-active-pill' : 'text-ink-secondary hover:text-orinoco'
                     }`}
                   >
                     USD $
@@ -506,8 +506,8 @@ export const CreditsView: React.FC<CreditsViewProps> = ({
                   <button
                     type="button"
                     onClick={() => handlePayCurrencyToggle('VES')}
-                    className={`px-3 py-1 text-xs font-semibold rounded-full ${
-                      payCurrency === 'VES' ? 'bg-ink text-canvas shadow-xs' : 'text-ink-secondary'
+                    className={`px-3 py-1 text-xs font-semibold rounded-full transition-all ${
+                      payCurrency === 'VES' ? 'orinoco-active-pill' : 'text-ink-secondary hover:text-orinoco'
                     }`}
                   >
                     Bs.

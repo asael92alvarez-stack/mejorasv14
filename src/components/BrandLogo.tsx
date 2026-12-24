@@ -35,8 +35,8 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({ compact = false, markOnly 
     );
   }
 
-  const width = compact ? 116 : 138;
-  const height = compact ? 38 : 45;
+  const width = compact ? 96 : 138;
+  const height = compact ? 32 : 45;
 
   return (
     <svg
@@ -77,7 +77,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({ compact = false, markOnly 
         y="73"
         textAnchor="end"
         className="fill-ink-secondary"
-        fontFamily="DM Sans, sans-serif"
+        fontFamily="Plus Jakarta Sans, sans-serif"
         fontWeight="600"
         fontSize="20"
         letterSpacing="3"

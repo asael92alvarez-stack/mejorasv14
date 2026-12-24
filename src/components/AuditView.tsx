@@ -85,7 +85,7 @@ export const AuditView: React.FC<AuditViewProps> = ({
     <div className="space-y-5">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
-          <h2 className="text-2xl font-bold tracking-tight text-ink">Auditoría física</h2>
+          <h2 className="font-editorial text-[26px] sm:text-3xl font-semibold tracking-tight text-ink">Auditoría física</h2>
           <p className="text-sm text-ink-secondary mt-0.5">
             Compara el conteo real contra el sistema, aplica ajustes y genera el acta en PDF.
           </p>

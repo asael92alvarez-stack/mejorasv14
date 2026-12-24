@@ -103,7 +103,7 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({
           <div className="flex justify-center mb-4">
             <BrandLogo />
           </div>
-          <h1 className="text-xl font-bold text-ink">
+          <h1 className="font-editorial text-2xl font-semibold text-ink">
             {isFirstRun ? 'Configuración inicial' : 'Acceso al sistema'}
           </h1>
           <p className="text-sm text-ink-secondary mt-1.5 max-w-xs mx-auto">

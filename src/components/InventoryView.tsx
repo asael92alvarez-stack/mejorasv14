@@ -139,7 +139,7 @@ export const InventoryView: React.FC<InventoryViewProps> = ({
     <div className="space-y-5">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
-          <h2 className="text-2xl font-bold tracking-tight text-ink">Inventario</h2>
+          <h2 className="font-editorial text-[26px] sm:text-3xl font-semibold tracking-tight text-ink">Inventario</h2>
           <p className="text-sm text-ink-secondary mt-0.5">
             {products.length} referencia(s) · Precios, margen unitario y existencias por talla.
           </p>

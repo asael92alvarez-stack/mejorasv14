@@ -1201,7 +1201,7 @@ export default function App() {
 
       {/* Top Navigation Bar (estilo pill flotante superior) */}
       <header className="sticky top-0 z-30 w-full bg-canvas/90 backdrop-blur-md pt-safe">
-        <div className="max-w-[1480px] mx-auto px-3.5 sm:px-5 lg:px-6 h-16 lg:h-[72px] flex items-center justify-between gap-3">
+        <div className="max-w-[1480px] mx-auto px-2.5 sm:px-5 lg:px-6 h-16 lg:h-[72px] flex items-center justify-between gap-1.5 sm:gap-3">
           {/* Brand */}
           <button
             type="button"
@@ -1230,8 +1230,8 @@ export default function App() {
                   onClick={() => navigate(item.id)}
                   className={`min-h-[38px] px-3.5 xl:px-4 rounded-full text-[13px] font-medium flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-all duration-150 ${
                     active
-                      ? 'bg-ink text-canvas font-semibold shadow-xs'
-                      : 'text-ink-secondary hover:text-ink hover:bg-surface-muted'
+                      ? 'orinoco-active-pill font-semibold'
+                      : 'text-ink-secondary hover:text-orinoco hover:bg-orinoco-soft'
                   }`}
                 >
                   <span>{item.label}</span>
@@ -1252,14 +1252,14 @@ export default function App() {
           </nav>
 
           {/* Controles derechos */}
-          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <div className="flex items-center gap-1 sm:gap-2 shrink-0">
             <button
               type="button"
               onClick={() => setRateModalOpen(true)}
-              className="min-h-[38px] px-3 rounded-full bg-surface hover:bg-surface-muted border border-orinoco-line text-xs flex items-center gap-1.5 whitespace-nowrap shadow-[0_1px_2px_rgba(24,19,26,0.03)] transition-colors"
+              className="h-[34px] sm:min-h-[38px] px-2 sm:px-3 rounded-full bg-surface hover:bg-surface-muted border border-orinoco-line text-[11px] sm:text-xs flex items-center gap-1 sm:gap-1.5 whitespace-nowrap shadow-[0_1px_2px_rgba(24,19,26,0.03)] transition-colors"
               title="Configurar tasa de cambio"
             >
-              <span className="text-orinoco font-bold">Bs/$</span>
+              <span className="text-orinoco font-bold">Bs<span className="hidden sm:inline">/$</span></span>
               <span className="font-mono tabular-nums font-semibold text-ink">
                 {store.exchangeRate.toFixed(2)}
               </span>
@@ -1271,7 +1271,7 @@ export default function App() {
               onClick={() => setDarkMode((d) => !d)}
               aria-label={darkMode ? 'Activar modo claro' : 'Activar modo oscuro'}
               title={darkMode ? 'Modo claro' : 'Modo oscuro'}
-              className="lg:hidden min-h-[38px] min-w-[38px] rounded-full bg-surface border border-orinoco-line flex items-center justify-center text-ink-secondary hover:text-ink transition-colors"
+              className="lg:hidden h-[34px] w-[34px] sm:h-[38px] sm:w-[38px] rounded-full bg-surface border border-orinoco-line flex items-center justify-center text-ink-secondary hover:text-orinoco transition-colors shrink-0"
             >
               {darkMode ? <Sun className="w-4 h-4 text-orinoco-sun" /> : <Moon className="w-4 h-4" />}
             </button>
@@ -1281,7 +1281,7 @@ export default function App() {
               onClick={() => setSyncModalOpen(true)}
               aria-label="Datos y respaldos"
               title="Datos y respaldos"
-              className="min-h-[38px] min-w-[38px] rounded-full bg-surface hover:bg-surface-muted border border-orinoco-line flex items-center justify-center text-ink-secondary hover:text-ink transition-colors"
+              className="h-[34px] w-[34px] sm:h-[38px] sm:w-[38px] rounded-full bg-surface hover:bg-surface-muted border border-orinoco-line flex items-center justify-center text-ink-secondary hover:text-orinoco transition-colors shrink-0"
             >
               <Cloud className="w-4 h-4" />
             </button>
@@ -1300,9 +1300,10 @@ export default function App() {
                 onClick={handleLogout}
                 title="Cerrar sesión"
                 aria-label="Cerrar sesión"
-                className="w-7 h-7 rounded-full flex items-center justify-center text-ink-muted hover:text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors"
+                className="h-7 px-2.5 rounded-full bg-rose-50 dark:bg-rose-950/65 border border-rose-200 dark:border-rose-800/70 text-rose-700 dark:text-rose-200 hover:bg-rose-600 hover:border-rose-600 hover:text-white text-[11px] font-semibold inline-flex items-center gap-1 transition-colors shrink-0"
               >
                 <LogOut className="w-3.5 h-3.5" />
+                <span>Salir</span>
               </button>
             </div>
 
@@ -1311,7 +1312,7 @@ export default function App() {
               onClick={handleLogout}
               aria-label="Cerrar sesión"
               title="Cerrar sesión"
-              className="xl:hidden min-h-[38px] min-w-[38px] rounded-full bg-surface border border-orinoco-line flex items-center justify-center text-ink-secondary hover:text-rose-600 transition-colors"
+              className="xl:hidden h-[34px] w-[34px] sm:h-[38px] sm:w-[38px] rounded-full bg-rose-50 dark:bg-rose-950/65 border border-rose-200 dark:border-rose-800/70 flex items-center justify-center text-rose-700 dark:text-rose-200 hover:bg-rose-600 hover:border-rose-600 hover:text-white transition-colors shrink-0"
             >
               <LogOut className="w-4 h-4" />
             </button>
@@ -1367,8 +1368,8 @@ export default function App() {
                   aria-label={item.label}
                   className={`relative w-9 h-9 rounded-full flex items-center justify-center transition-all duration-150 ${
                     active
-                      ? 'bg-ink text-canvas shadow-xs'
-                      : 'text-ink-secondary hover:text-ink hover:bg-surface-muted'
+                      ? 'orinoco-active-pill'
+                      : 'text-ink-secondary hover:text-orinoco hover:bg-orinoco-soft'
                   }`}
                 >
                   <Icon className="w-[17px] h-[17px]" />
@@ -1407,7 +1408,7 @@ export default function App() {
               onClick={handleLogout}
               title="Cerrar sesión"
               aria-label="Cerrar sesión"
-              className="w-9 h-9 rounded-full flex items-center justify-center text-ink-secondary hover:text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors"
+              className="w-9 h-9 rounded-full bg-rose-50 dark:bg-rose-950/60 border border-rose-200/90 dark:border-rose-800/70 flex items-center justify-center text-rose-700 dark:text-rose-200 hover:bg-rose-600 hover:border-rose-600 hover:text-white transition-colors"
             >
               <LogOut className="w-[17px] h-[17px]" />
             </button>
@@ -1521,7 +1522,7 @@ export default function App() {
           {activeTab === 'more' && (
             <div className="space-y-4 bento-enter">
               <div>
-                <h2 className="text-2xl font-bold tracking-tight text-ink">Más módulos</h2>
+                <h2 className="font-editorial text-[26px] font-semibold tracking-tight text-ink">Más módulos</h2>
                 <p className="text-sm text-ink-secondary mt-0.5">
                   Operador actual: {currentUser.name} · @{currentUser.username}
                 </p>
@@ -1607,8 +1608,8 @@ export default function App() {
                 }}
                 className={`relative min-h-[48px] rounded-full flex flex-col items-center justify-center gap-0.5 text-[10px] font-medium transition-all ${
                   active
-                    ? 'bg-ink text-canvas font-semibold'
-                    : 'text-ink-muted hover:text-ink'
+                    ? 'orinoco-active-pill font-semibold'
+                    : 'text-ink-muted hover:text-orinoco'
                 }`}
               >
                 <Icon className="w-[18px] h-[18px]" />
